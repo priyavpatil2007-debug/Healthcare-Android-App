@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/health_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="First Aid Guide"
+            android:layout_marginTop="30dp"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#222"/>
+
+        <!-- Disease Name -->
+        <TextView
+            android:id="@+id/txtDiseaseName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Disease Name"
+            android:textColor="#090909"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Important Notice -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:layout_marginTop="20dp"
+            android:background="#FFF6E6">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚠"
+                android:textSize="20sp"
+                android:textColor="#F4A000"
+                android:layout_marginEnd="10dp"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Important Notice"
+                    android:textStyle="bold"
+                    android:textColor="#333"
+                    android:textSize="14sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="These are general first aid steps. Always seek professional medical help for accurate diagnosis and treatment."
+                    android:textSize="13sp"
+                    android:textColor="#666"
+                    android:layout_marginTop="4dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Voice Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSpeak"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="#2563EB"
+                android:text="🔊 Listen"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnCall108"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="#DC2626"
+                android:text="🚑 Call 108"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+
+        <!-- Steps Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Follow These Steps:"
+            android:textStyle="bold"
+            android:textColor="#444"
+
+            android:textSize="15sp"
+            android:layout_marginTop="34dp"/>
+
+        <!-- Step 1 -->
+        <TextView
+            android:id="@+id/step1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 1"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="30dp"/>
+
+        <!-- Step 2 -->
+        <TextView
+            android:id="@+id/step2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 2"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Step 3 -->
+        <TextView
+            android:id="@+id/step3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 3"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Step 4 -->
+        <TextView
+            android:id="@+id/step4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 4"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Step 5 -->
+        <TextView
+            android:id="@+id/step5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 5"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="10dp"/>
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnHospital"
+            android:text="Find Nearby Hospital"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#E91E32"
+            android:layout_marginTop="25dp"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
+

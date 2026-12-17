@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "347614953322",
+    "project_id": "healthcare-cc3fa",
+    "storage_bucket": "healthcare-cc3fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:347614953322:android:deae60b1287b2ceaad2f13",
+        "android_client_info": {
+          "package_name": "com.example.healthcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeVUW3iXyav0R74LiXllrkuqwT-BUzHtk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
